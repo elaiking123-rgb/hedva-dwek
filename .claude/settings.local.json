@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude plugin *)",
+      "WebFetch(domain:api.anthropic.com)",
+      "Bash(curl -s \"https://api.anthropic.com/v1/design/h/1QQsKEioksZv2JWiiY5wCg?open_file=Hedva+Dwek.html\" -L --max-time 15)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "Bash(npm install *)",
+      "Bash(node exports/puppeteer-screenshot.js)",
+      "Bash(unzip -o \"/Users/qryspyn/Downloads/אתר תכשיטים.zip\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(gh auth *)",
+      "Bash(git --version)",
+      "Bash(git config *)"
+    ]
+  }
+}

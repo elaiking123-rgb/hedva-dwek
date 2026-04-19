@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="he" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hedva Dwek Collection — Browse our full range of handcrafted luxury rings, necklaces, bracelets, and earrings.">
+  <meta name="keywords" content="luxury jewelry collection, gold rings, diamond necklaces, handcrafted bracelets, Hedva Dwek">
+  <meta name="author" content="Hedva Dwek">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Collection — Hedva Dwek Luxury Jewelry">
+  <meta property="og:description" content="Browse our full range of handcrafted luxury jewelry — rings, necklaces, bracelets, earrings, and bespoke pieces.">
+  <meta property="og:url" content="https://hedvadwek.com/catalog.html">
+  <meta property="og:image" content="assets/images/og-catalog.jpg">
+
+  <title>Collection — Hedva Dwek</title>
+  <link rel="canonical" href="https://hedvadwek.com/catalog.html">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+
+  <style>
+    /* Screen-reader only utility */
+    .sr-only {
+      position: absolute; width: 1px; height: 1px;
+      padding: 0; margin: -1px; overflow: hidden;
+      clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
+    /* Filter hide/show */
+    .product-card[hidden] { display: none; }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <nav class="nav nav--scrolled" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Hedva Dwek — Home">
+        Hedva <span>Dwek</span>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="catalog.html" class="nav__link active" aria-current="page">Collection</a></li>
+        <li><a href="about.html" class="nav__link">Our Story</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobileNav" role="menu">
+      <a href="index.html" class="nav__link" role="menuitem">Home</a>
+      <a href="catalog.html" class="nav__link active" role="menuitem">Collection</a>
+      <a href="about.html" class="nav__link" role="menuitem">Our Story</a>
+      <a href="contact.html" class="nav__link" role="menuitem">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ==================== CATALOG HERO ==================== -->
+    <header class="catalog-hero" aria-labelledby="catalog-title">
+      <div class="container">
+        <p class="label reveal">Handcrafted Luxury</p>
+        <div class="gold-divider reveal" aria-hidden="true"><span class="gold-divider__diamond"></span></div>
+        <h1 class="heading-section reveal" id="catalog-title" style="color:var(--color-white)">
+          The Full <em>Collection</em>
+        </h1>
+        <p class="body-text reveal" style="color:rgba(255,255,255,0.55);max-width:480px;margin-inline:auto;margin-top:var(--space-4)">
+          Every piece tells a story. Browse rings, necklaces, bracelets, earrings, and our bespoke service.
+        </p>
+      </div>
+    </header>
+
+    <!-- ==================== FILTERS ==================== -->
+    <div class="catalog-filters" role="navigation" aria-label="Filter by category">
+      <div class="container">
+        <div class="catalog-filters__inner" role="list">
+          <button class="filter-btn active" data-filter="all" role="listitem" aria-pressed="true">All Pieces</button>
+          <button class="filter-btn" data-filter="rings" role="listitem" aria-pressed="false">Rings</button>
+          <button class="filter-btn" data-filter="necklaces" role="listitem" aria-pressed="false">Necklaces</button>
+          <button class="filter-btn" data-filter="bracelets" role="listitem" aria-pressed="false">Bracelets</button>
+          <button class="filter-btn" data-filter="earrings" role="listitem" aria-pressed="false">Earrings</button>
+          <button class="filter-btn" data-filter="bespoke" role="listitem" aria-pressed="false">Bespoke</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== CATALOG GRID ==================== -->
+    <section class="catalog-main" aria-labelledby="catalog-title">
+      <div class="container">
+
+        <p class="label" id="results-count" aria-live="polite" style="margin-bottom:var(--space-8);color:var(--color-text-light)">Showing 12 pieces</p>
+
+        <div class="catalog-grid" id="catalogGrid" role="list">
+
+          <!-- Ring 1 -->
+          <article class="product-card reveal" data-category="rings" aria-label="Lumière Solitaire Ring" role="listitem">
+            <div class="product-card__image-wrap">
+              <div class="product-card__placeholder" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" stroke="#C9A96E" stroke-width="1"><circle cx="40" cy="40" r="26"/><circle cx="40" cy="40" r="16"/><path d="M40 14 L40 24 M40 56 L40 66 M14 40 L24 40 M56 40 L66 40" stroke-width="1.5"/></svg>
+              </div>
+              <span class="product-card__badge">New</span>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" style="flex:1;justify-content:center" onclick="openEnquiry('Lumière Solitaire Ring')">Enquire</button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Rings</p>
+              <h2 class="product-card__name">Lumière Solitaire</h2>
+              <p class="product-card__price">From <strong>₪4,800</strong></p>
+            </div>
+          </article>
+
+          <!-- Necklace 1 -->
+          <article class="product-card reveal reveal-delay-1" data-category="necklaces" aria-label="Étoile Pendant Necklace" role="listitem">
+            <div class="product-card__image-wrap">
+              <div class="product-card__placeholder" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" stroke="#C9A96E" stroke-width="1"><path d="M40 14 L44 30 L60 30 L47 40 L52 56 L40 46 L28 56 L33 40 L20 30 L36 30 Z"/></svg>
+              </div>
+              <span class="product-card__badge">Bestseller</span>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" style="flex:1;justify-content:center" onclick="openEnquiry('Étoile Pendant')">Enquire</button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Necklaces</p>
+              <h2 class="product-card__name">Étoile Pendant</h2>
+              <p class="product-card__price">From <strong>₪6,200</strong></p>
+            </div>
+          </article>
+
+          <!-- Bracelet 1 -->
+          <article class="product-card reveal reveal-delay-2" data-category="bracelets" aria-label="Aurore Tennis Bracelet" role="listitem">
+            <div class="product-card__image-wrap">
+              <div class="product-card__placeholder" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" stroke="#C9A96E" stroke-width="1"><ellipse cx="40" cy="40" rx="24" ry="12"/><ellipse cx="40" cy="40" rx="24" ry="12" transform="rotate(60 40 40)"/><ellipse cx="40" cy="40" rx="24" ry="12" transform="rotate(120 40 40)"/><circle cx="40" cy="40" r="4"/></svg>
+              </div>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" style="flex:1;justify-content:center" onclick="openEnquiry('Aurore Tennis Bracelet')">Enquire</button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Bracelets</p>
+              <h2 class="product-card__name">Aurore Tennis</h2>
+              <p class="product-card__price">From <strong>₪3,600</strong></p>
+            </div>
+          </article>
+
+          <!-- Earring 1 -->
+          <article class="product-card reveal reveal-delay-3" data-category="earrings" aria-label="Cascade Drop Earrings" role="listitem">
+            <div class="product-card__image-wrap">
+              <div class="product-card__placeholder" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" stroke="#C9A96E" stroke-width="1"><circle cx="32" cy="22" r="6"/><path d="M32 28 L28 52 L32 58 L36 52 Z"/><circle cx="48" cy="22" r="6"/><path d="M48 28 L44 52 L48 58 L52 52 Z"/></svg>
+              </div>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" style="flex:1;justify-content:center" onclick="openEnquiry('Cascade Drop Earrings')">Enquire</button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Earrings</p>
+              <h2 class="product-card__name">Cascade Drops</h2>
+              <p class="product-card__price">From <strong>₪2,900</strong></p>
+            </div>
+          </article>
+
+          <!-- Ring 2 -->
+          <article class="product-card reveal" data-category="rings" aria-label="Halo Eternity Ring" role="listitem">
+            <div class="product-card__image-wrap">
+              <div class="product-card__placeholder" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" stroke="#C9A96E" stroke-width="1"><circle cx="40" cy="40" r="26"/><circle cx="40" cy="40" r="20"/><circle cx="40" cy="14" r="3"/><circle cx="60" cy="27" r="3"/><circle cx="60" cy="53" r="3"/><circle cx="40" cy="66" r="3"/><circle cx="20" cy="53" r="3"/><circle cx="20" cy="27" r="3"/></svg>
+              </div>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" style="flex:1;justify-content:center" onclick="openEnquiry('Halo Eternity Ring')">Enquire</button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Rings</p>
+              <h2 class="product-card__name">Halo Eternity</h2>
+              <p class="product-card__price">From <strong>₪7,400</strong></p>
+            </div>
+          </article>
+
+          <!-- Necklace 2 -->
+          <article class="product-card reveal reveal-delay-1" data-category="necklaces" aria-label="Soleil Chain Necklace" role="listitem">
+            <div class="product-card__image-wrap">
+              <div class="product-card__placeholder" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" stroke="#C9A96E" stroke-width="1"><circle cx="40" cy="40" r="10"/><path d="M40 10 C55 10 70 25 70 40 C70 55 55 70 40 70" stroke-dasharray="5 3"/><path d="M40 10 C25 10 10 25 10 40 C10 55 25 70 40 70" stroke-dasharray="5 3"/></svg>
+              </div>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" style="flex:1;justify-content:center" onclick="openEnquiry('Soleil Chain Necklace')">Enquire</button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Necklaces</p>
+              <h2 class="product-card__name">Soleil Chain</h2>
+              <p class="product-card__price">From <strong>₪3,100</strong></p>
+            </div>
+          </article>
+
+          <!-- Bespoke 1 -->
+          <article class="product-card reveal reveal-delay-2" data-category="bespoke" aria-label="Bespoke Engagement Ring" role="listitem">
+            <div class="product-card__image-wrap" style="background:linear-gradient(145deg,#1A1208,#2C2416)">
+              <div class="product-card__placeholder" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" stroke="#E2C898" stroke-width="1"><polygon points="40,12 50,30 70,30 55,42 62,62 40,50 18,62 25,42 10,30 30,30"/></svg>
+              </div>
+              <span class="product-card__badge" style="background:var(--color-gold)">Bespoke</span>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" style="flex:1;justify-content:center" onclick="openEnquiry('Bespoke Engagement Ring')">Request Design</button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Bespoke</p>
+              <h2 class="product-card__name">Engagement Ring</h2>
+              <p class="product-card__price">Price on <strong>Request</strong></p>
+            </div>
+          </article>
+
+          <!-- Earring 2 -->
+          <article class="product-card reveal reveal-delay-3" data-category="earrings" aria-label="Luna Hoop Earrings" role="listitem">
+            <div class="product-card__image-wrap">
+              <div class="product-card__placeholder" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" stroke="#C9A96E" stroke-width="1"><circle cx="27" cy="40" r="16"/><circle cx="27" cy="40" r="10"/><circle cx="53" cy="40" r="16"/><circle cx="53" cy="40" r="10"/></svg>
+              </div>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" style="flex:1;justify-content:center" onclick="openEnquiry('Luna Hoop Earrings')">Enquire</button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Earrings</p>
+              <h2 class="product-card__name">Luna Hoops</h2>
+              <p class="product-card__price">From <strong>₪1,800</strong></p>
+            </div>
+          </article>
+
+          <!-- Ring 3 -->
+          <article class="product-card reveal" data-category="rings" aria-label="Vintage Cluster Ring" role="listitem">
+            <div class="product-card__image-wrap">
+              <div class="product-card__placeholder" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" stroke="#C9A96E" stroke-width="1"><circle cx="40" cy="40" r="10"/><circle cx="40" cy="20" r="6"/><circle cx="57" cy="29" r="6"/><circle cx="57" cy="51" r="6"/><circle cx="40" cy="60" r="6"/><circle cx="23" cy="51" r="6"/><circle cx="23" cy="29" r="6"/></svg>
+              </div>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" style="flex:1;justify-content:center" onclick="openEnquiry('Vintage Cluster Ring')">Enquire</button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Rings</p>
+              <h2 class="product-card__name">Vintage Cluster</h2>
+              <p class="product-card__price">From <strong>₪5,600</strong></p>
+            </div>
+          </article>
+
+          <!-- Bracelet 2 -->
+          <article class="product-card reveal reveal-delay-1" data-category="bracelets" aria-label="Petal Bangle Bracelet" role="listitem">
+            <div class="product-card__image-wrap">
+              <div class="product-card__placeholder" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" stroke="#C9A96E" stroke-width="1"><circle cx="40" cy="40" r="28"/><circle cx="40" cy="40" r="22"/><path d="M40 12 L40 18 M64 27 L59 30 M64 53 L59 50 M40 68 L40 62 M16 53 L21 50 M16 27 L21 30"/></svg>
+              </div>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" style="flex:1;justify-content:center" onclick="openEnquiry('Petal Bangle')">Enquire</button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Bracelets</p>
+              <h2 class="product-card__name">Petal Bangle</h2>
+              <p class="product-card__price">From <strong>₪2,400</strong></p>
+            </div>
+          </article>
+
+          <!-- Bespoke 2 -->
+          <article class="product-card reveal reveal-delay-2" data-category="bespoke" aria-label="Bespoke Wedding Band" role="listitem">
+            <div class="product-card__image-wrap" style="background:linear-gradient(145deg,#1A1208,#2C2416)">
+              <div class="product-card__placeholder" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" stroke="#E2C898" stroke-width="1"><circle cx="40" cy="40" r="26"/><circle cx="40" cy="40" r="20"/><path d="M14 40 Q28 34 40 40 Q52 46 66 40" stroke-width="1.5"/></svg>
+              </div>
+              <span class="product-card__badge" style="background:var(--color-gold)">Bespoke</span>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" style="flex:1;justify-content:center" onclick="openEnquiry('Bespoke Wedding Band')">Request Design</button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Bespoke</p>
+              <h2 class="product-card__name">Wedding Band</h2>
+              <p class="product-card__price">Price on <strong>Request</strong></p>
+            </div>
+          </article>
+
+          <!-- Necklace 3 -->
+          <article class="product-card reveal reveal-delay-3" data-category="necklaces" aria-label="Arche Collar Necklace" role="listitem">
+            <div class="product-card__image-wrap">
+              <div class="product-card__placeholder" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" stroke="#C9A96E" stroke-width="1"><path d="M15 50 Q40 20 65 50"/><path d="M22 55 Q40 28 58 55"/><circle cx="40" cy="62" r="6"/></svg>
+              </div>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" style="flex:1;justify-content:center" onclick="openEnquiry('Arche Collar Necklace')">Enquire</button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Necklaces</p>
+              <h2 class="product-card__name">Arche Collar</h2>
+              <p class="product-card__price">From <strong>₪8,900</strong></p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BESPOKE CTA ==================== -->
+    <section class="brand-story section" aria-labelledby="bespoke-cta-title">
+      <div class="container">
+        <div style="text-align:center;max-width:600px;margin-inline:auto">
+          <p class="label reveal">Custom Creation</p>
+          <div class="gold-divider reveal" aria-hidden="true"><span class="gold-divider__diamond"></span></div>
+          <h2 class="heading-section reveal" id="bespoke-cta-title" style="color:var(--color-white)">
+            Can't Find What<br><em>You Envision?</em>
+          </h2>
+          <p class="reveal" style="color:rgba(255,255,255,0.6);font-size:var(--size-md);line-height:var(--leading-loose);margin-block:var(--space-6)">
+            Our bespoke service creates one-of-a-kind pieces crafted exclusively for you.
+            From concept to creation, we guide every step.
+          </p>
+          <a href="contact.html" class="btn btn--gold-outline reveal">Begin a Bespoke Journey</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== ENQUIRY MODAL ==================== -->
+  <div id="enquiryModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__overlay" onclick="closeEnquiry()"></div>
+    <div class="modal__box">
+      <button class="modal__close" onclick="closeEnquiry()" aria-label="Close modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <p class="label">Enquiry</p>
+      <h2 class="modal__title" id="modalTitle" style="font-family:var(--font-heading);font-size:var(--size-2xl);font-weight:300;margin-block:var(--space-2) var(--space-6)">I'm interested in…</h2>
+      <p id="modalPiece" style="font-size:var(--size-md);color:var(--color-gold);font-family:var(--font-heading);font-style:italic;margin-bottom:var(--space-6)"></p>
+      <p style="font-size:var(--size-sm);color:var(--color-text-light);line-height:var(--leading-loose);margin-bottom:var(--space-6)">
+        Leave your details and we'll be in touch within 24 hours to discuss availability, sizing, and pricing.
+      </p>
+      <a href="contact.html" class="btn btn--primary" style="width:100%;justify-content:center">Go to Contact Form</a>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand-name">Hedva Dwek</p>
+          <p class="footer__tagline">Luxury jewelry handcrafted with rare materials and meticulous artisanship.</p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="#" class="social-link" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" class="social-link" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__heading">Shop</h3>
+          <ul class="footer__links"><li><a href="catalog.html" class="footer__link">All Jewelry</a></li><li><a href="catalog.html?filter=rings" class="footer__link">Rings</a></li><li><a href="catalog.html?filter=necklaces" class="footer__link">Necklaces</a></li><li><a href="catalog.html?filter=bracelets" class="footer__link">Bracelets</a></li><li><a href="catalog.html?filter=earrings" class="footer__link">Earrings</a></li></ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Company</h3>
+          <ul class="footer__links"><li><a href="about.html" class="footer__link">Our Story</a></li><li><a href="contact.html" class="footer__link">Contact Us</a></li></ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Visit Us</h3>
+          <p class="footer__link">23 Ben Yehuda St., Tel Aviv</p>
+          <a href="tel:+97236123456" class="footer__link" style="display:block;margin-top:var(--space-3)">+972 3 612 3456</a>
+          <a href="mailto:hello@hedvadwek.com" class="footer__link">hello@hedvadwek.com</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2024 Hedva Dwek. All rights reserved.</p>
+        <nav class="footer__bottom-links"><a href="#">Privacy</a><a href="#">Terms</a></nav>
+      </div>
+    </div>
+  </footer>
+
+  <style>
+    .modal {
+      position: fixed; inset: 0; z-index: 2000;
+      display: flex; align-items: center; justify-content: center;
+      padding: var(--space-6);
+    }
+    .modal[hidden] { display: none; }
+    .modal__overlay {
+      position: absolute; inset: 0;
+      background: rgba(0,0,0,0.7);
+      backdrop-filter: blur(4px);
+    }
+    .modal__box {
+      position: relative; z-index: 1;
+      background: var(--color-white);
+      padding: var(--space-10);
+      max-width: 480px; width: 100%;
+      animation: fadeUp 0.3s ease;
+    }
+    .modal__close {
+      position: absolute; top: var(--space-4); right: var(--space-4);
+      color: var(--color-text-light);
+      transition: color var(--transition-base);
+    }
+    .modal__close:hover { color: var(--color-charcoal); }
+  </style>
+
+  <script src="js/main.js" defer></script>
+  <script>
+    function openEnquiry(piece) {
+      const modal = document.getElementById('enquiryModal');
+      document.getElementById('modalPiece').textContent = piece;
+      modal.hidden = false;
+      document.body.style.overflow = 'hidden';
+      modal.querySelector('.modal__close').focus();
+    }
+    function closeEnquiry() {
+      document.getElementById('enquiryModal').hidden = true;
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeEnquiry();
+    });
+  </script>
+</body>
+</html>

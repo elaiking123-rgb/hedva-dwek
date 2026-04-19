@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 60" fill="none">
+  <defs>
+    <linearGradient id="wGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C9A84C"></stop>
+      <stop offset="40%" stop-color="#E2C97E"></stop>
+      <stop offset="70%" stop-color="#C9A84C"></stop>
+      <stop offset="100%" stop-color="#8B6914"></stop>
+    </linearGradient>
+  </defs>
+  <text x="0" y="46" font-family="&#39;Cormorant Garamond&#39;, Georgia, serif" font-size="48" font-weight="300" fill="url(#wGold)" letter-spacing="8">Hedva Dwek.</text>
+</svg>
